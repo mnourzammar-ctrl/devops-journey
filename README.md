@@ -1,4 +1,3 @@
-My hands-on journey from backend development to DevOps and Cloud.
+# devops-journey
 
-## Progress
-- Secure Git setup: SSH keys and signed commits
+My hands-on journey from backend development to DevOps and Cloud.
